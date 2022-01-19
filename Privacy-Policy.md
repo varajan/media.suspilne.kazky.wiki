@@ -21,8 +21,8 @@
 <p><strong>Log Data</strong></p>
 <p>I want to inform you that whenever you use my Service, in case of an error in the app I collect
     data and information (through third party products) on your phone called Log Data. This Log Data
-    may include information such as your devices’s Internet Protocol (“IP”) address, device name,
-    operating system version, configuration of the app when utilising my Service, the time and date
+    may include information such as your devices' Internet Protocol (“IP”) address, device name,
+    operating system version, configuration of the app when utilizing my Service, the time and date
     of your use of the Service, and other statistics.</p>
 
 <p><strong>Links to Other Sites</strong></p>
